@@ -1,3 +1,5 @@
+![Logo Nexus IA](nexus-logo.svg)
+
 # Nexus IA
 
 ### Une plateforme industrielle pensée pour les métiers de terrain
