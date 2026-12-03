@@ -26,6 +26,42 @@ Nexus Edge AI est une application annexe de saisie intelligente développée pou
 
 Les captures et concepts servent à illustrer les choix de conception. Les fonctions montrées ne doivent pas être interprétées comme une application industrielle déjà opérationnelle.
 
+### Agent de méthode · Analyse de la pièce
+
+![Agent de méthode : pièce et documents](Capture%20d'%C3%A9cran%202026-12-02%20172344.png)
+
+### Agent de méthode · Construction de la gamme
+
+![Agent de méthode : construction](Capture%20d'%C3%A9cran%202026-12-02%20172406.png)
+
+### Coût Radar · Comparaison et résultat
+
+![Coût Radar : résultat](Capture%20d'%C3%A9cran%202026-12-03%20214332.png)
+
+<details><summary>Voir les autres écrans de la maquette</summary>
+
+#### Agent de méthode · Relecture
+![Relecture](Capture%20d'%C3%A9cran%202026-12-02%20172435.png)
+
+#### Agent de méthode · Chiffrage (capture antérieure)
+![Chiffrage](Capture%20d'%C3%A9cran%202026-12-02%20170008.png)
+
+#### Coût Radar · Contexte
+![Contexte](Capture%20d'%C3%A9cran%202026-12-03%20213847.png)
+
+#### Coût Radar · Coûts directs
+![Coûts directs](Capture%20d'%C3%A9cran%202026-12-03%20214055.png)
+
+#### Coût Radar · Options à comparer
+![Options](Capture%20d'%C3%A9cran%202026-12-03%20214126.png)
+
+#### Coût Radar · Exploitation et contrat
+![Exploitation](Capture%20d'%C3%A9cran%202026-12-03%20214307.png)
+
+</details>
+
+
+
 ## Contact
 
 **Amador Perez** · Perezamador1234@gmail.com
