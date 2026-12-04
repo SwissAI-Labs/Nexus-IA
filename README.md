@@ -1,14 +1,16 @@
-![Nexus IA](nexus-logo.svg)
+<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus IA logo" /></p>
 
-# Nexus IA
+<h1 align="center">Nexus IA</h1>
 
-![Swiss Made](https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge)
+<p align="center"><strong>A Swiss vision for tailor-made industrial intelligence</strong><br />Plan. Compare. Decide.</p>
 
-### A vision for sovereign, tailor-made industrial AI
+<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Status-Visual%20prototype-087E8B?style=for-the-badge" alt="Visual prototype" /></p>
 
 Developed in Switzerland, Nexus IA explores industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
 
 > **Status: visual prototype.** Screens contain illustrative data; business logic and AI capabilities remain to be developed. The prototype is a design reference for a future Python desktop application.
+
+[Methods Agent](#methods-agent--ai-assisted-process-planning) · [Cost Radar](#cost-radar) · [Tailored development](#tailored-development-and-future-possibilities) · [Specifications](#capp-project-specifications) · [Contact](#contact)
 
 ## Designed around industrial decisions
 
@@ -99,8 +101,11 @@ The Cost Radar specifications ([English](SPECIFICATIONS_COST_RADAR_EN.md) · [Fr
 
 ## Project presentations
 
-- [English presentation](Nexus_IA_Enterprise_Presentation_EN_v3.pdf)
-- [French presentation](Nexus_IA_Presentation_Entreprise_GitHub_v3%20%281%29.pdf)
+| Document | English | Français |
+| --- | --- | --- |
+| Enterprise presentation | [English](Nexus_IA_Enterprise_Presentation_EN_v3.pdf) | [Français](Nexus_IA_Presentation_Entreprise_GitHub_v3%20%281%29.pdf) |
+| CAPP specifications | [English](SPECIFICATIONS_CAPP_EN.md) | [Français](SPECIFICATIONS_CAPP.md) |
+| Cost Radar specifications | [English](SPECIFICATIONS_COST_RADAR_EN.md) | [Français](SPECIFICATIONS_COUT_RADAR.md) |
 
 ## Related project
 
@@ -110,4 +115,4 @@ The Cost Radar specifications ([English](SPECIFICATIONS_COST_RADAR_EN.md) · [Fr
 
 **Amador Perez** · [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com)
 
-I am interested in discussing tailored industrial AI development with companies and engineering teams.
+Interested in discussing a tailored industrial AI project or exploring a prototype with your team? Contact Amador to discuss your workflows and development needs.
