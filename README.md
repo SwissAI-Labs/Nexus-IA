@@ -4,7 +4,7 @@
 
 ### A vision for sovereign, tailor-made industrial AI
 
-Nexus IA explores a new generation of industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
+Developed in Switzerland, Nexus IA explores industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
 
 > **Status: visual prototype.** Screens contain illustrative data; business logic and AI capabilities remain to be developed. The prototype is a design reference for a future Python desktop application.
 
@@ -36,7 +36,7 @@ A prototype for comparing intervention scenarios, delivery delays, operating cos
 
 ## Related project
 
-[Nexus Edge AI](https://github.com/perezamador1234-art/Nexus-Edge-AI) is a field-oriented intelligent data capture application and a potential component of the wider Nexus IA vision.
+[Nexus Edge IA](https://github.com/perezamador1234-art/Nexus-Edge-IA) is a field-oriented intelligent data capture application and a potential component of the wider Nexus IA vision.
 
 ## Contact
 
