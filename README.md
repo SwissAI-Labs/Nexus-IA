@@ -89,6 +89,10 @@ Nexus IA is intended to be adapted to a company's workflows, rather than impose 
 
 These are possibilities for a future tailored project, not features delivered by this visual prototype. Scope, feasibility and implementation would be defined with the organisation concerned.
 
+## CAPP project specifications
+
+The [CAPP project specifications](SPECIFICATIONS_CAPP.md) preserve the proposed Python architecture, CAD and OCR components, data model, machining rules and user interface requirements for future development. They describe a target system and recommended options; they do not imply that those capabilities have been implemented.
+
 ## Project presentations
 
 - [English presentation](Nexus_IA_Enterprise_Presentation_EN_v3.pdf)
