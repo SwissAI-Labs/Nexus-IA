@@ -1,69 +1,45 @@
-![Logo Nexus IA](nexus-logo.svg)
+![Nexus IA](nexus-logo.svg)
 
 # Nexus IA
 
-### Une plateforme industrielle pensée pour les métiers de terrain
+### A vision for sovereign, tailor-made industrial AI
 
-Nexus IA est un projet de plateforme qui explore une autre façon de concevoir les outils industriels : des applications sur mesure, lisibles et assistées par IA, pensées pour la maîtrise des données et une utilisation locale lorsque cela est possible.
+Nexus IA explores a new generation of industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
 
-> **Statut : maquette visuelle interactive.** L’interface présente des données d’exemple ; ses fonctions métier et son IA restent à développer. Elle sert de référence graphique pour une future application Python.
+> **Status: visual prototype.** Screens contain illustrative data; business logic and AI capabilities remain to be developed. The prototype is a design reference for a future Python desktop application.
 
-## Agent de méthode
+## Methods Agent · AI-assisted process planning
 
-Une préparation des méthodes assistée par IA, organisée en étapes : pièce et documents, construction de la gamme, relecture humaine, puis validation et chiffrage. Le concept prévoit de s’appuyer sur les plans, les machines disponibles et les gammes historiques afin de proposer des opérations à examiner par le préparateur.
+A proposed four-step CAPP workflow: analyse the part and its documents, build the process plan, review operations and sources, then validate and estimate costs. The concept explores using prior manufacturing knowledge and machine data while keeping the human preparer in control.
 
-## Coût Radar
+### Part and documents
+![Methods Agent: part and documents](Capture%20d'%C3%A9cran%202026-12-03%20222106.png)
 
-Un parcours de chiffrage destiné à visualiser les coûts et les éléments qui influencent une intervention. Les données et calculs de la maquette sont illustratifs ; le moteur réel reste à développer.
+### Process plan construction
+![Methods Agent: process plan](Capture%20d'%C3%A9cran%202026-12-03%20222130.png)
 
-## Vision
+### Review and final document
+![Methods Agent: review](Capture%20d'%C3%A9cran%202026-12-03%20222158.png)
 
-Développer des outils adaptés aux besoins d’entreprises industrielles en Suisse : utilisables par les équipes métier, contrôlables par l’entreprise et conçus pour un fonctionnement local lorsque le cas d’usage le permet. Cette vision propose une alternative aux solutions exclusivement SaaS ; elle ne présume pas que tous les usages seront nécessairement hors ligne.
+![Methods Agent: final document](Capture%20d'%C3%A9cran%202026-12-03%20222224.png)
 
-Nexus Edge AI est une application annexe de saisie intelligente développée pour un besoin de terrain. Sa présentation technique se trouve dans le dépôt Nexus-Edge-AI du même compte.
+## Cost Radar
 
-## Visuels
+A prototype for comparing intervention scenarios, delivery delays, operating costs and contract penalties. Figures and results are examples.
 
-Les captures et concepts servent à illustrer les choix de conception. Les fonctions montrées ne doivent pas être interprétées comme une application industrielle déjà opérationnelle.
+![Cost Radar: scenario comparison](Capture%20d'%C3%A9cran%202026-12-03%20214332.png)
 
-### Agent de méthode · Analyse de la pièce
+## Project presentations
 
-![Agent de méthode : pièce et documents](Capture%20d'%C3%A9cran%202026-12-02%20172344.png)
+- [English presentation](Nexus_IA_Enterprise_Presentation_EN_v3.pdf)
+- [French presentation](Nexus_IA_Presentation_Entreprise_GitHub_v3%20%281%29.pdf)
 
-### Agent de méthode · Construction de la gamme
+## Related project
 
-![Agent de méthode : construction](Capture%20d'%C3%A9cran%202026-12-02%20172406.png)
-
-### Coût Radar · Comparaison et résultat
-
-![Coût Radar : résultat](Capture%20d'%C3%A9cran%202026-12-03%20214332.png)
-
-<details><summary>Voir les autres écrans de la maquette</summary>
-
-#### Agent de méthode · Relecture
-![Relecture](Capture%20d'%C3%A9cran%202026-12-02%20172435.png)
-
-#### Agent de méthode · Chiffrage (capture antérieure)
-![Chiffrage](Capture%20d'%C3%A9cran%202026-12-02%20170008.png)
-
-#### Coût Radar · Contexte
-![Contexte](Capture%20d'%C3%A9cran%202026-12-03%20213847.png)
-
-#### Coût Radar · Coûts directs
-![Coûts directs](Capture%20d'%C3%A9cran%202026-12-03%20214055.png)
-
-#### Coût Radar · Options à comparer
-![Options](Capture%20d'%C3%A9cran%202026-12-03%20214126.png)
-
-#### Coût Radar · Exploitation et contrat
-![Exploitation](Capture%20d'%C3%A9cran%202026-12-03%20214307.png)
-
-</details>
-
-
+[Nexus Edge AI](https://github.com/perezamador1234-art/Nexus-Edge-AI) is a field-oriented intelligent data capture application and a potential component of the wider Nexus IA vision.
 
 ## Contact
 
-**Amador Perez** · Perezamador1234@gmail.com
+**Amador Perez** · [Perezamador1234@gmail.com](mailto:Perezamador1234@gmail.com)
 
-Je souhaite échanger avec des entreprises et des équipes intéressées par le développement de solutions industrielles sur mesure.
+I am interested in discussing tailored industrial AI development with companies and engineering teams.
