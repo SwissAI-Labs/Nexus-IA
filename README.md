@@ -36,6 +36,10 @@ A prototype for comparing intervention scenarios, delivery delays, operating cos
 ### Options to compare
 ![Cost Radar: options to compare](1.png)
 
+### Operations and contract
+
+![Cost Radar: operations and contract](1111.png)
+
 ### Scenario comparison
 ![Cost Radar: scenario comparison](Capture%20d'%C3%A9cran%202026-12-03%20214332.png)
 
