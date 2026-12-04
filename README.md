@@ -27,6 +27,16 @@ A proposed four-step CAPP workflow: analyse the part and its documents, build th
 
 A prototype for comparing intervention scenarios, delivery delays, operating costs and contract penalties. Figures and results are examples.
 
+### Context and data
+![Cost Radar: context and data](111.png)
+
+### Direct costs
+![Cost Radar: direct costs](11.png)
+
+### Options to compare
+![Cost Radar: options to compare](1.png)
+
+### Scenario comparison
 ![Cost Radar: scenario comparison](Capture%20d'%C3%A9cran%202026-12-03%20214332.png)
 
 ## Project presentations
