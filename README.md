@@ -93,6 +93,10 @@ These are possibilities for a future tailored project, not features delivered by
 
 The [CAPP project specifications](SPECIFICATIONS_CAPP.md) preserve the proposed Python architecture, CAD and OCR components, data model, machining rules and user interface requirements for future development. They describe a target system and recommended options; they do not imply that those capabilities have been implemented.
 
+## Cost Radar project specifications
+
+The [Cost Radar specifications](SPECIFICATIONS_COUT_RADAR.md) document the proposed calculation engine, data model, document processing, scenario comparison and future development steps.
+
 ## Project presentations
 
 - [English presentation](Nexus_IA_Enterprise_Presentation_EN_v3.pdf)
