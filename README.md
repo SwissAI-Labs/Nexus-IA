@@ -1,12 +1,12 @@
-<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus IA logo" /></p>
+<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus AI logo" /></p>
 
-<h1 align="center">Nexus IA</h1>
+<h1 align="center">Nexus AI</h1>
 
 <p align="center"><strong>A Swiss vision for tailor-made industrial intelligence</strong><br />Plan. Compare. Decide.</p>
 
 <p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Status-Visual%20prototype-087E8B?style=for-the-badge" alt="Visual prototype" /></p>
 
-Developed in Switzerland, Nexus IA explores industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
+Developed in Switzerland, Nexus AI explores industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
 
 > **Status: visual prototype.** Screens contain illustrative data; business logic and AI capabilities remain to be developed. The prototype is a design reference for a future Python desktop application.
 
@@ -14,7 +14,7 @@ Developed in Switzerland, Nexus IA explores industrial tools designed around rea
 
 ## Designed around industrial decisions
 
-Industrial teams need to turn technical documents, production constraints and field information into decisions that can be explained and reviewed. Nexus IA presents two complementary concepts: a Methods Agent for preparing manufacturing operations, and Cost Radar for comparing the consequences of intervention scenarios.
+Industrial teams need to turn technical documents, production constraints and field information into decisions that can be explained and reviewed. Nexus AI presents two complementary concepts: a Methods Agent for preparing manufacturing operations, and Cost Radar for comparing the consequences of intervention scenarios.
 
 The aim is to make relevant assumptions, costs and sources visible to the people responsible for the decision. These screens illustrate possible workflows and are a starting point for discussion with companies and engineering teams.
 
@@ -80,7 +80,7 @@ The final screen illustrates a comparison of the scenarios and their consequence
 
 ## Tailored development and future possibilities
 
-Nexus IA is intended to be adapted to a company's workflows, rather than impose a fixed process. Depending on the project, development could include:
+Nexus AI is intended to be adapted to a company's workflows, rather than impose a fixed process. Depending on the project, development could include:
 
 - **Business-specific workflows:** adapt the steps, terminology, approval points and outputs to the company's operations.
 - **Manufacturing knowledge:** structure relevant methods, machine capabilities, tooling and prior process plans for use in preparation and review.
@@ -109,7 +109,7 @@ The Cost Radar specifications ([English](SPECIFICATIONS_COST_RADAR_EN.md) · [Fr
 
 ## Related project
 
-[Nexus Edge IA](https://github.com/SwissAI-Labs/Nexus-Edge-IA) is a field-oriented intelligent data capture application and a potential component of the wider Nexus IA vision.
+[Nexus Edge AI](https://github.com/SwissAI-Labs/Nexus-Edge-IA) is a field-oriented intelligent data capture application and a potential component of the wider Nexus AI vision.
 
 ## Contact
 
