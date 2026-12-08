@@ -23,7 +23,7 @@ Parcours : contexte et données → coûts directs → options → exploitation 
 - **Validation :** Pydantic pour les modèles ; decimal.Decimal pour les montants avec arrondi explicite.
 - **Stockage :** SQLite pour une première version locale ; PostgreSQL et SQLAlchemy si un usage partagé est nécessaire. Prévoir migrations et sauvegardes.
 - **Interface :** application Python de bureau envisagée ; choix du framework à confirmer. Interface web React/FastAPI à étudier comme option.
-- **Documents :** PyMuPDF pour les PDF ; PaddleOCR ou autre OCR pour les scans si nécessaire. Extraction par IA éventuellement, avec validation humaine et choix explicite du traitement local ou externe.
+- **Documents :** PyMuPDF pour les PDF ; PaddleOCR ou autre OCR pour les scans si nécessaire. Extraction par AI éventuellement, avec validation humaine et choix explicite du traitement local ou externe.
 - **Exports :** PDF et tableur ; JSON pour les échanges structurés. Bibliothèques à choisir.
 - **Tests :** pytest pour les calculs, la comparaison et les cas limites.
 - **Optimisation future :** OR-Tools si la recherche d’une solution sous contraintes le justifie ; inutile pour comparer quelques scénarios saisis manuellement.
@@ -46,7 +46,7 @@ Durée, unité, taux, périmètre, hypothèses et source. Calendriers et chevauc
 Document et page, extrait, type, condition d’application, paramètres, période, plafond éventuel et validation. Les clauses ambiguës restent à confirmer.
 
 ### Résultat et traçabilité
-Postes détaillés, total, écarts à la référence, avertissements, date, version du moteur, données utilisées et corrections manuelles. Distinguer données saisies, importées, estimées et proposées par IA.
+Postes détaillés, total, écarts à la référence, avertissements, date, version du moteur, données utilisées et corrections manuelles. Distinguer données saisies, importées, estimées et proposées par AI.
 
 ## 5. Règles de calcul
 
@@ -63,9 +63,9 @@ Postes détaillés, total, écarts à la référence, avertissements, date, vers
 
 Scénario A : 10 000 CHF de coûts directs + 4 h d’arrêt × 2 000 CHF/h + 0 CHF de pénalité validée = 18 000 CHF. Scénario B : 6 000 CHF + 8 h × 2 000 CHF/h + 3 000 CHF de pénalité validée = 25 000 CHF. Écart B − A : 7 000 CHF. Ces chiffres ne sont ni des tarifs réels ni une règle contractuelle.
 
-## 6. Documents et assistance IA
+## 6. Documents et assistance AI
 
-L’import de devis, contrats ou rapports peut proposer des montants, dates et clauses avec leur source et, si possible, leur page. L’IA peut aider à classer ou résumer ; une personne vérifie et accepte chaque donnée avant le calcul. Afficher les champs incertains ou absents et ne jamais inventer de valeur. Définir si un traitement externe est autorisé avant d’envoyer des documents à un service tiers.
+L’import de devis, contrats ou rapports peut proposer des montants, dates et clauses avec leur source et, si possible, leur page. L’AI peut aider à classer ou résumer ; une personne vérifie et accepte chaque donnée avant le calcul. Afficher les champs incertains ou absents et ne jamais inventer de valeur. Définir si un traitement externe est autorisé avant d’envoyer des documents à un service tiers.
 
 ## 7. Interface envisagée
 
@@ -86,7 +86,7 @@ Prévoir contrôles de saisie, historique des modifications, versions, sauvegard
 2. Construire le modèle et le moteur Python, avec des tests sur des cas calculés à la main.
 3. Ajouter saisie, comparaison, traçabilité et enregistrement local.
 4. Ajouter export et gestion des documents ; vérifier rendu et reproductibilité.
-5. Expérimenter OCR/IA avec vérification humaine, puis envisager intégrations et optimisation selon les besoins.
+5. Expérimenter OCR/AI avec vérification humaine, puis envisager intégrations et optimisation selon les besoins.
 
 ## 10. Points à confirmer avant de coder
 
