@@ -89,8 +89,8 @@ Construis une interface ergonomique en 3 panneaux synchronisés + chronogramme :
    - Liste des machines du parc avec statut, disponibilité, taux horaire et capabilités.
    - Formulaire modal complet pour **ajouter/éditer une machine** dans la base de données.
 2. **Panneau Central (Éditeur de Gamme Intelligent) :**
-   - **Double vue basculable :** Vue Graphe interactif (React Flow avec nœuds colorés par secteur, flèches de dépendance, badge de confiance IA) ET Vue Tableau Méthodes classique (éditable en ligne).
-   - **Actions rapides sur chaque bloc :** Changer la machine parmi les alternatives compatibles, modifier $T_r$ / $T_u$, scinder une phase, ajouter une consigne de bridage, lire la justification IA.
+   - **Double vue basculable :** Vue Graphe interactif (React Flow avec nœuds colorés par secteur, flèches de dépendance, badge de confiance AI) ET Vue Tableau Méthodes classique (éditable en ligne).
+   - **Actions rapides sur chaque bloc :** Changer la machine parmi les alternatives compatibles, modifier $T_r$ / $T_u$, scinder une phase, ajouter une consigne de bridage, lire la justification AI.
 3. **Panneau Droit (Inspecteur STEP + PDF & Validation) :**
    - **Onglet 3D (STEP) :** Rendu interactif Three.js/OpenCASCADE avec mise en surbrillance des entités détectées (perçages, poches, faces critiques).
    - **Onglet Plan 2D (PDF) :** Affichage du plan avec liste des cotes critiques, tolérances GD&T et traitements extraits.
