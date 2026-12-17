@@ -1,10 +1,10 @@
-<p align="center"><img src="nexus-logo.svg" width="130" alt="Nexus AI logo" /></p>
+<h1 align="center">
+  <img src="docs/figures/nexus-header.svg" width="100%" alt="Nexus AI — Plan. Compare. Decide." />
+</h1>
 
-<h1 align="center">Nexus AI</h1>
-
-<p align="center"><strong>A Swiss vision for tailor-made industrial intelligence</strong><br />Plan. Compare. Decide.</p>
-
-<p align="center"><img src="https://img.shields.io/badge/Swiss-Made-red?style=for-the-badge" alt="Swiss Made" /> <img src="https://img.shields.io/badge/Status-Visual%20prototype-087E8B?style=for-the-badge" alt="Visual prototype" /></p>
+<p align="center">
+  <strong>A Swiss vision for tailor-made industrial intelligence</strong> &nbsp; · &nbsp; Visual prototype
+</p>
 
 Developed in Switzerland, Nexus AI explores industrial tools designed around real workflows, clear interfaces and control over enterprise data. It is intended as an alternative to exclusively cloud-based SaaS, with local operation where appropriate.
 

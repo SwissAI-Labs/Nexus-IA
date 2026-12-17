@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 238" width="1080" height="238" role="img" aria-labelledby="name motto">
+  <title id="name">Nexus AI</title>
+  <desc id="motto">SwissAI-Labs. Plan. Compare. Decide.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.3">
+      <stop stop-color="#0d1824"/>
+      <stop offset="1" stop-color="#112c39"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#207074" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#15545d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#7ae1d4" opacity=".2"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1080" height="238" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1080" height="238" fill="url(#bg)"/>
+    <circle cx="896" cy="119" r="246" fill="url(#aura)"/>
+    <path d="M686 0H1080V238H686Z" fill="url(#grid)"/>
+    <g transform="translate(896 119)" fill="none" stroke="#70d3c7">
+      <!-- Intersecting paths around one shared centre. -->
+      <circle r="145" opacity=".16"/>
+      <circle r="104" opacity=".32" stroke-dasharray="2 7"/>
+      <g stroke-width="1.4">
+        <ellipse rx="160" ry="70" transform="rotate(-13)" stroke="#70d3c7" opacity=".84"/>
+        <ellipse rx="160" ry="70" transform="rotate(47)" stroke="#70d3c7" opacity=".76"/>
+        <ellipse rx="160" ry="70" transform="rotate(107)" opacity=".62"/>
+      </g>
+      <circle r="67" stroke="#70d3c7" stroke-width="1.5" fill="#102633"/>
+      <g stroke="#102633" stroke-width="2.6">
+        <g transform="rotate(-13)" fill="#83e1cf">
+          <circle cx="160" cy="0" r="6.3"/>
+          <circle cx="-160" cy="0" r="5.5"/>
+          <circle cx="-113.14" cy="-49.5" r="4.4"/>
+        </g>
+        <g transform="rotate(47)" fill="#83e1cf">
+          <circle cx="138.56" cy="-35" r="5.8"/>
+          <circle cx="-138.56" cy="35" r="6.2"/>
+        </g>
+        <g transform="rotate(107)" fill="#83e1cf">
+          <circle cx="-80" cy="-60.62" r="5.4"/>
+          <circle cx="80" cy="60.62" r="5.4"/>
+        </g>
+      </g>
+    </g>
+    <!-- Existing Nexus mark, in the coordinates of nexus-logo.svg. -->
+    <g transform="translate(818 39) scale(4)">
+      <g transform="translate(8 8)"><path fill="#73D4C5" d="M9,0 L23,8 L23,19 L15,24 L8,20 L8,12 L13,15 L13,18 L18,15 L18,10 L5,3 Z"/><path fill="#63CABB" d="M0,7 L5,4 L16,10 L16,16 L5,10 L5,22 L0,19 Z"/><path fill="#98E1D6" d="M9,0 L23,8 L18,10 L5,3 Z"/></g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(48 39)">
+        <rect width="24" height="24" fill="#e33445" rx="4"/>
+        <path fill="#fff" d="M9.5 4.5h5v5h5v5h-5v5h-5v-5h-5v-5h5Z"/>
+      </g>
+      <text x="85" y="59" font-size="21" font-weight="700" fill="#8dded2" letter-spacing="2.4">SwissAI-Labs</text>
+      <text x="45" y="137" font-size="67" font-weight="700" fill="#f5f9fc" letter-spacing="-2.1">Nexus AI</text>
+      <text x="48" y="192" font-size="28" fill="#c0d4df">Plan. Compare. Decide.</text>
+    </g>
+  </g>
+</svg>
